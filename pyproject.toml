@@ -1,0 +1,10 @@
+[project]
+name = "img2pdf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=12.2.0",
+    "pyqt6>=6.11.0",
+]
